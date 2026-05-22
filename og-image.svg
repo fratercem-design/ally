@@ -1,0 +1,65 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0A0A0A"/>
+      <stop offset="50%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#0A0A0A"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="15" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="strongGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="30" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <rect width="1200" height="630" fill="url(#bgGradient)"/>
+  
+  <circle cx="100" cy="100" r="150" fill="#00D632" opacity="0.05"/>
+  <circle cx="1100" cy="530" r="200" fill="#00D632" opacity="0.05"/>
+  <circle cx="600" cy="315" r="300" fill="#00D632" opacity="0.03"/>
+  
+  <text x="150" y="200" font-family="Arial, sans-serif" font-size="120" fill="#00D632" opacity="0.08" font-weight="bold">$</text>
+  <text x="950" y="450" font-family="Arial, sans-serif" font-size="150" fill="#00D632" opacity="0.08" font-weight="bold">$</text>
+  
+  <g transform="translate(600, 80)">
+    <rect x="-40" y="-40" width="80" height="80" rx="20" fill="#00D632" filter="url(#glow)"/>
+    <text x="0" y="15" font-family="Arial, sans-serif" font-size="50" fill="#0A0A0A" text-anchor="middle" font-weight="bold">🏦</text>
+  </g>
+  
+  <text x="600" y="200" font-family="Space Grotesk, Inter, Arial, sans-serif" font-size="72" fill="#ffffff" text-anchor="middle" font-weight="800">
+    NO OVERDRAFT
+  </text>
+  <text x="600" y="280" font-family="Space Grotesk, Inter, Arial, sans-serif" font-size="72" fill="#00D632" text-anchor="middle" font-weight="800">
+    FEES. EVER.
+  </text>
+  
+  <text x="600" y="350" font-family="Inter, Arial, sans-serif" font-size="28" fill="#9CA3AF" text-anchor="middle" font-weight="400">
+    Stop letting banks punish you for being human.
+  </text>
+  
+  <g transform="translate(600, 450)">
+    <rect x="-250" y="-50" width="500" height="100" rx="20" fill="#00D632" opacity="0.2" filter="url(#strongGlow)"/>
+    <rect x="-240" y="-45" width="480" height="90" rx="15" fill="#1A1A1A" stroke="#00D632" stroke-width="3"/>
+    <text x="0" y="15" font-family="Inter, Arial, sans-serif" font-size="32" fill="#ffffff" text-anchor="middle" font-weight="600">Join 10M+ Smart Bankers</text>
+  </g>
+  
+  <text x="600" y="580" font-family="Inter, Arial, sans-serif" font-size="20" fill="#6B7280" text-anchor="middle">
+    🌮 Buy tacos before payday. Pay $0 in fees.
+  </text>
+  
+  <rect x="30" y="30" width="60" height="4" fill="#00D632" opacity="0.5"/>
+  <rect x="30" y="30" width="4" height="60" fill="#00D632" opacity="0.5"/>
+  
+  <rect x="1110" y="596" width="60" height="4" fill="#00D632" opacity="0.5"/>
+  <rect x="1166" y="540" width="4" height="60" fill="#00D632" opacity="0.5"/>
+</svg>

@@ -1,0 +1,1284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- SEO Meta Tags -->
+    <title>NO OVERDRAFT FEES EVER | Ally Bank - The Bank That Doesn't Punish You</title>
+    <meta name="description" content="Stop paying overdraft fees. Ally Bank has NO overdraft fees EVER. Join millions who escaped traditional banking. Open an account with referral link and bank smarter.">
+    <meta name="keywords" content="no overdraft fees, best online bank, modern banking app, avoid overdraft charges, online banking with no fees, digital banking alternative, smart online banking, fintech banking app, best bank for creators, bank without overdraft penalties">
+    <meta name="author" content="Ally Bank Referral">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ally-nofees.com">
+    <meta property="og:title" content="NO OVERDRAFT FEES EVER | Ally Bank">
+    <meta property="og:description" content="Stop letting banks punish you for being human. Ally has NO overdraft fees EVER. Join the smarter side of banking.">
+    <meta property="og:image" content="https://ally-nofees.com/og-image.svg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="NO OVERDRAFT FEES EVER | Ally Bank">
+    <meta name="twitter:description" content="Imagine paying $35 because you bought tacos before payday. Yeah. Ally doesn't do that.">
+    <meta name="twitter:image" content="https://ally-nofees.com/twitter-image.svg">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://ally-nofees.com">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏦</text></svg>">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ally: {
+                            purple: '#6B2D5C',
+                            dark: '#0A0A0A',
+                            darker: '#050505',
+                            gray: '#1A1A1A',
+                            accent: '#00D632',
+                            light: '#F5F5F5'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                        display: ['Space Grotesk', 'Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'float-delayed': 'float 6s ease-in-out 2s infinite',
+                        'pulse-glow': 'pulse-glow 2s ease-in-out infinite',
+                        'gradient': 'gradient 15s ease infinite',
+                        'glitch': 'glitch 1s linear infinite',
+                        'rain': 'rain 1s linear infinite',
+                        'shimmer': 'shimmer 2s linear infinite',
+                        'bounce-slow': 'bounce 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        },
+                        'pulse-glow': {
+                            '0%, 100%': { boxShadow: '0 0 20px rgba(0, 214, 50, 0.3)' },
+                            '50%': { boxShadow: '0 0 40px rgba(0, 214, 50, 0.6)' },
+                        },
+                        gradient: {
+                            '0%, 100%': { backgroundPosition: '0% 50%' },
+                            '50%': { backgroundPosition: '100% 50%' },
+                        },
+                        glitch: {
+                            '0%, 100%': { transform: 'translate(0)' },
+                            '20%': { transform: 'translate(-2px, 2px)' },
+                            '40%': { transform: 'translate(-2px, -2px)' },
+                            '60%': { transform: 'translate(2px, 2px)' },
+                            '80%': { transform: 'translate(2px, -2px)' },
+                        },
+                        rain: {
+                            '0%': { transform: 'translateY(-100vh)', opacity: '0' },
+                            '50%': { opacity: '1' },
+                            '100%': { transform: 'translateY(100vh)', opacity: '0' },
+                        },
+                        shimmer: {
+                            '0%': { backgroundPosition: '-200% 0' },
+                            '100%': { backgroundPosition: '200% 0' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        * {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background: #0A0A0A;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0A0A0A;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #00D632;
+            border-radius: 4px;
+        }
+        
+        /* Glassmorphism */
+        .glass {
+            background: rgba(26, 26, 26, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        
+        .glass-card {
+            background: linear-gradient(135deg, rgba(26, 26, 26, 0.8) 0%, rgba(10, 10, 10, 0.9) 100%);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+        
+        /* Animated gradient background */
+        .gradient-bg {
+            background: linear-gradient(-45deg, #0A0A0A, #1a1a2e, #16213e, #0A0A0A);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+        }
+        
+        /* Neon glow effects */
+        .neon-glow {
+            box-shadow: 0 0 20px rgba(0, 214, 50, 0.3), 0 0 40px rgba(0, 214, 50, 0.1);
+        }
+        
+        .neon-text {
+            text-shadow: 0 0 10px rgba(0, 214, 50, 0.5), 0 0 20px rgba(0, 214, 50, 0.3);
+        }
+        
+        /* Glitch effect */
+        .glitch-text {
+            position: relative;
+        }
+        .glitch-text::before,
+        .glitch-text::after {
+            content: attr(data-text);
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+        .glitch-text::before {
+            animation: glitch 2s infinite linear alternate-reverse;
+            color: #00D632;
+            z-index: -1;
+        }
+        .glitch-text::after {
+            animation: glitch 3s infinite linear alternate-reverse;
+            color: #ff0040;
+            z-index: -2;
+        }
+        
+        /* Money rain particles */
+        .money-particle {
+            position: absolute;
+            color: #00D632;
+            font-size: 20px;
+            opacity: 0.3;
+            animation: rain 3s linear infinite;
+        }
+        
+        /* Button styles */
+        .btn-primary {
+            background: linear-gradient(135deg, #00D632 0%, #00b82b 100%);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 40px rgba(0, 214, 50, 0.4);
+        }
+        
+        .btn-primary::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transform: rotate(30deg);
+            transition: all 0.6s;
+        }
+        
+        .btn-primary:hover::after {
+            left: 100%;
+        }
+        
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(0, 214, 50, 0.5);
+        }
+        
+        /* Card hover effects */
+        .hover-lift {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .hover-lift:hover {
+            transform: translateY(-8px);
+            border-color: rgba(0, 214, 50, 0.5);
+            box-shadow: 0 20px 40px rgba(0, 214, 50, 0.1);
+        }
+        
+        /* Strikethrough animation */
+        .strike-through {
+            position: relative;
+            display: inline-block;
+        }
+        .strike-through::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            width: 100%;
+            height: 3px;
+            background: #ff0040;
+            transform: scaleX(0);
+            transform-origin: right;
+            transition: transform 0.6s ease;
+        }
+        .strike-through.active::after {
+            transform: scaleX(1);
+            transform-origin: left;
+        }
+        
+        /* Progress bar */
+        .progress-bar {
+            background: linear-gradient(90deg, #00D632, #00ff44);
+            background-size: 200% 100%;
+            animation: shimmer 2s linear infinite;
+        }
+        
+        /* FAQ accordion */
+        .faq-item {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+        }
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+        .faq-icon {
+            transition: transform 0.3s ease;
+        }
+        
+        /* Sticky CTA */
+        .sticky-cta {
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+        .sticky-cta.visible {
+            transform: translateY(0);
+        }
+        
+        /* Exit intent popup */
+        .exit-popup {
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+        .exit-popup.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        /* Accessibility */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border-width: 0;
+        }
+        
+        /* Focus styles */
+        button:focus-visible,
+        a:focus-visible {
+            outline: 2px solid #00D632;
+            outline-offset: 2px;
+        }
+        
+        /* Responsive typography */
+        @media (max-width: 640px) {
+            .hero-title {
+                font-size: 2.5rem;
+                line-height: 1.1;
+            }
+        }
+        
+        /* Scroll reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <!-- Skip to main content -->
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-ally-accent text-black px-4 py-2 rounded-lg z-50">
+        Skip to main content
+    </a>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-40 glass" role="navigation" aria-label="Main navigation">
+        <div class="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+            <div class="flex items-center justify-between h-16 lg:h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center space-x-2 group" aria-label="Ally Bank Home">
+                    <div class="w-10 h-10 rounded-xl bg-ally-accent flex items-center justify-center group-hover:scale-110 transition-transform">
+                        <span class="text-2xl">🏦</span>
+                    </div>
+                    <span class="font-bold text-xl hidden sm:block font-display">ALLY</span>
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#why-ally" class="text-gray-300 hover:text-white transition-colors">Why Ally</a>
+                    <a href="#comparison" class="text-gray-300 hover:text-white transition-colors">Comparison</a>
+                    <a href="#viral" class="text-gray-300 hover:text-white transition-colors">The Truth</a>
+                    <a href="#faq" class="text-gray-300 hover:text-white transition-colors">FAQ</a>
+                </div>
+                
+                <!-- CTA -->
+                <a href="https://ally.com/referral?code=2J5X2J2J7B&CP=WebAppReferFriend" target="_blank" rel="noopener noreferrer" class="btn-primary px-5 py-2.5 rounded-lg font-semibold text-black text-sm">
+                    Open Account
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="relative min-h-screen flex items-center overflow-hidden pt-20" aria-labelledby="hero-title">
+            <!-- Animated Background -->
+            <div class="absolute inset-0 gradient-bg"></div>
+            
+            <!-- Floating Money Particles -->
+            <div class="absolute inset-0 overflow-hidden pointer-events-none">
+                <div class="money-particle left-[10%]" style="animation-delay: 0s; animation-duration: 4s;">$</div>
+                <div class="money-particle left-[20%]" style="animation-delay: 1s; animation-duration: 5s;">$</div>
+                <div class="money-particle left-[35%]" style="animation-delay: 2s; animation-duration: 3.5s;">$</div>
+                <div class="money-particle left-[50%]" style="animation-delay: 0.5s; animation-duration: 4.5s;">$</div>
+                <div class="money-particle left-[65%]" style="animation-delay: 1.5s; animation-duration: 3s;">$</div>
+                <div class="money-particle left-[80%]" style="animation-delay: 2.5s; animation-duration: 5.5s;">$</div>
+                <div class="money-particle left-[90%]" style="animation-delay: 3s; animation-duration: 4s;">$</div>
+            </div>
+            
+            <!-- Glow Effects -->
+            <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-ally-accent/10 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-ally-purple/20 rounded-full blur-3xl"></div>
+            
+            <div class="relative w-full px-4 sm:px-6 lg:px-8 xl:px-12 py-12 lg:py-20">
+                <div class="max-w-5xl mx-auto text-center">
+                    <!-- Trust Badge -->
+                    <div class="inline-flex items-center space-x-2 px-4 py-2 rounded-full glass mb-8 animate-pulse-glow">
+                        <span class="w-2 h-2 bg-ally-accent rounded-full animate-pulse"></span>
+                        <span class="text-sm font-medium text-gray-300">Trusted by 10M+ customers</span>
+                    </div>
+                    
+                    <!-- Main Headline -->
+                    <h1 id="hero-title" class="hero-title text-5xl sm:text-6xl lg:text-8xl xl:text-9xl font-black leading-none mb-6 font-display tracking-tight">
+                        <span class="block text-transparent bg-clip-text bg-gradient-to-r from-ally-accent to-emerald-400 neon-text glitch-text" data-text="NO OVERDRAFT">
+                            NO OVERDRAFT
+                        </span>
+                        <span class="block text-white mt-2">
+                            FEES. EVER.
+                        </span>
+                    </h1>
+                    
+                    <!-- Subheadline -->
+                    <p class="text-xl sm:text-2xl lg:text-3xl text-gray-400 mb-8 max-w-3xl mx-auto font-medium">
+                        Stop letting banks punish you for being human.
+                    </p>
+                    
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center mb-8">
+                        <a href="https://ally.com/referral?code=2J5X2J7B&CP=WebAppReferFriend" target="_blank" rel="noopener noreferrer" class="btn-primary px-10 py-5 rounded-2xl font-bold text-black text-xl flex items-center justify-center space-x-3 group">
+                            <span>Open Your Ally Account</span>
+                            <i data-lucide="arrow-right" class="w-6 h-6 group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                        <a href="#comparison" class="btn-secondary px-10 py-5 rounded-2xl font-semibold text-white text-xl">
+                            See The Difference
+                        </a>
+                    </div>
+                    
+                    <!-- Microtext -->
+                    <p class="text-gray-500 text-lg">
+                        Online banking built for real life. 
+                        <span class="text-ally-accent">No hidden fees. No BS.</span>
+                    </p>
+                    
+                    <!-- Floating Card Visual -->
+                    <div class="mt-16 relative max-w-md mx-auto">
+                        <div class="glass-card p-6 rounded-3xl border-ally-accent/30 animate-float">
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-12 h-12 rounded-full bg-ally-accent/20 flex items-center justify-center">
+                                        <i data-lucide="shield-check" class="w-6 h-6 text-ally-accent"></i>
+                                    </div>
+                                    <div>
+                                        <p class="font-semibold">Ally Bank</p>
+                                        <p class="text-sm text-gray-500">Debit Card</p>
+                                    </div>
+                                </div>
+                                <span class="text-ally-accent font-bold">$0.00</span>
+                            </div>
+                            <div class="h-2 bg-gray-700 rounded-full overflow-hidden">
+                                <div class="progress-bar h-full w-full rounded-full"></div>
+                            </div>
+                            <p class="text-sm text-gray-500 mt-2 text-center">Overdraft Fees: <span class="text-ally-accent font-bold">$0</span></p>
+                        </div>
+                        
+                        <!-- Floating Elements -->
+                        <div class="absolute -left-8 top-1/2 glass-card p-3 rounded-xl animate-float" style="animation-delay: 0.5s;">
+                            <i data-lucide="check-circle" class="w-6 h-6 text-ally-accent"></i>
+                        </div>
+                        <div class="absolute -right-8 bottom-1/4 glass-card p-3 rounded-xl animate-float-delayed">
+                            <i data-lucide="zap" class="w-6 h-6 text-ally-accent"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Bar -->
+        <section class="py-8 border-y border-white/5" aria-label="Statistics">
+            <div class="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <div>
+                        <p class="text-3xl sm:text-4xl font-bold text-ally-accent">$0</p>
+                        <p class="text-gray-500 text-sm mt-1">Overdraft Fees</p>
+                    </div>
+                    <div>
+                        <p class="text-3xl sm:text-4xl font-bold text-ally-accent">10M+</p>
+                        <p class="text-gray-500 text-sm mt-1">Happy Customers</p>
+                    </div>
+                    <div>
+                        <p class="text-3xl sm:text-4xl font-bold text-ally-accent">4.9★</p>
+                        <p class="text-gray-500 text-sm mt-1">App Store Rating</p>
+                    </div>
+                    <div>
+                        <p class="text-3xl sm:text-4xl font-bold text-ally-accent">24/7</p>
+                        <p class="text-gray-500 text-sm mt-1">Human Support</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why People Are Leaving Traditional Banks -->
+        <section id="why-ally" class="py-20 lg:py-32" aria-labelledby="why-title">
+            <div class="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+                <div class="max-w-6xl mx-auto">
+                    <!-- Section Header -->
+                    <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                        <span class="text-ally-accent font-semibold tracking-wider uppercase text-sm">The Great Escape</span>
+                        <h2 id="why-title" class="text-3xl sm:text-4xl lg:text-5xl font-bold mt-3 mb-4 font-display">
+                            Why People Are <span class="text-ally-accent">Leaving</span> Traditional Banks
+                        </h2>
+                        <p class="text-gray-400 text-lg">
+                            Millions are ditching big banks that profit from your mistakes. Here's why:
+                        </p>
+                    </div>
+                    
+                    <!-- Pain Points Grid -->
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <!-- Pain Point 1 -->
+                        <div class="glass-card p-8 rounded-3xl hover-lift reveal">
+                            <div class="w-16 h-16 rounded-2xl bg-red-500/10 flex items-center justify-center mb-6">
+                                <i data-lucide="alert-triangle" class="w-8 h-8 text-red-500"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3">$35 Overdraft Fees</h3>
+                            <p class="text-gray-400 leading-relaxed">
+                                Traditional banks charge you $35 every time you accidentally spend more than you have. Buy a $5 coffee, pay $40 total. Insane.
+                            </p>
+                            <div class="mt-4 flex items-center space-x-2 text-red-400">
+                                <i data-lucide="x-circle" class="w-5 h-5"></i>
+                                <span class="font-semibold">Big Banks Do This</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Pain Point 2 -->
+                        <div class="glass-card p-8 rounded-3xl hover-lift reveal" style="transition-delay: 0.1s;">
+                            <div class="w-16 h-16 rounded-2xl bg-red-500/10 flex items-center justify-center mb-6">
+                                <i data-lucide="eye-off" class="w-8 h-8 text-red-500"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3">Hidden Penalties</h3>
+                            <p class="text-gray-400 leading-relaxed">
+                                Monthly maintenance fees, minimum balance fees, paper statement fees. They nickel and dime you for literally everything.
+                            </p>
+                            <div class="mt-4 flex items-center space-x-2 text-red-400">
+                                <i data-lucide="x-circle" class="w-5 h-5"></i>
+                                <span class="font-semibold">Big Banks Do This</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Pain Point 3 -->
+                        <div class="glass-card p-8 rounded-3xl hover-lift reveal" style="transition-delay: 0.2s;">
+                            <div class="w-16 h-16 rounded-2xl bg-red-500/10 flex items-center justify-center mb-6">
+                                <i data-lucide="smartphone-off" class="w-8 h-8 text-red-500"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3">Outdated Apps</h3>
+                            <p class="text-gray-400 leading-relaxed">
+                                Clunky interfaces, slow transfers, no real-time notifications. Banking like it's 2005 while living in 2026.
+                            </p>
+                            <div class="mt-4 flex items-center space-x-2 text-red-400">
+                                <i data-lucide="x-circle" class="w-5 h-5"></i>
+                                <span class="font-semibold">Big Banks Do This</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- The Ally Solution -->
+                    <div class="mt-16 glass-card p-8 lg:p-12 rounded-3xl border-ally-accent/30 reveal">
+                        <div class="grid lg:grid-cols-2 gap-12 items-center">
+                            <div>
+                                <h3 class="text-2xl lg:text-3xl font-bold mb-4 font-display">
+                                    Ally Does The <span class="text-ally-accent">Opposite</span>
+                                </h3>
+                                <ul class="space-y-4">
+                                    <li class="flex items-start space-x-3">
+                                        <i data-lucide="check-circle" class="w-6 h-6 text-ally-accent flex-shrink-0 mt-0.5"></i>
+                                        <span class="text-gray-300"><strong class="text-white">No overdraft fees ever.</strong> We simply decline the transaction or pull from savings. Zero penalties.</span>
+                                    </li>
+                                    <li class="flex items-start space-x-3">
+                                        <i data-lucide="check-circle" class="w-6 h-6 text-ally-accent flex-shrink-0 mt-0.5"></i>
+                                        <span class="text-gray-300"><strong class="text-white">No monthly fees.</strong> No minimum balance. No hidden charges. Ever.</span>
+                                    </li>
+                                    <li class="flex items-start space-x-3">
+                                        <i data-lucide="check-circle" class="w-6 h-6 text-ally-accent flex-shrink-0 mt-0.5"></i>
+                                        <span class="text-gray-300"><strong class="text-white">Award-winning app.</strong> Real-time notifications, instant transfers, modern design.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="text-center lg:text-right">
+                                <div class="inline-block glass-card p-8 rounded-3xl">
+                                    <p class="text-6xl font-bold text-ally-accent mb-2">$0</p>
+                                    <p class="text-xl text-gray-400">Overdraft Fees</p>
+                                    <p class="text-sm text-gray-500 mt-2">Forever. Guaranteed.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Viral Meme Section -->
+        <section id="viral" class="py-20 lg:py-32 relative overflow-hidden" aria-labelledby="viral-title">
+            <!-- Background Glow -->
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-ally-accent/5 rounded-full blur-3xl"></div>
+            
+            <div class="relative w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+                <div class="max-w-4xl mx-auto text-center reveal">
+                    <!-- Meme Header -->
+                    <div class="inline-block mb-8">
+                        <span class="px-4 py-2 rounded-full bg-ally-accent/10 border border-ally-accent/30 text-ally-accent text-sm font-semibold">
+                            💀 The Truth They Don't Want You To See
+                        </span>
+                    </div>
+                    
+                    <h2 id="viral-title" class="text-3xl sm:text-4xl lg:text-6xl font-bold mb-8 font-display leading-tight">
+                        Imagine Paying <span class="text-red-500 line-through">$35</span> Because You Bought <span class="text-ally-accent">Tacos</span> Before Payday
+                    </h2>
+                    
+                    <!-- Taco Visual -->
+                    <div class="text-8xl mb-8 animate-bounce-slow">🌮</div>
+                    
+                    <!-- The Punchline -->
+                    <div class="glass-card p-8 lg:p-12 rounded-3xl border-ally-accent/50 mb-8">
+                        <p class="text-2xl sm:text-3xl lg:text-4xl font-bold text-white mb-4">
+                            Yeah. Ally Doesn't Do That.
+                        </p>
+                        <p class="text-gray-400 text-lg max-w-2xl mx-auto">
+                            We believe you shouldn't be punished for living your life. Buy the tacos. Get the coffee. Live your life without fear of predatory fees.
+                        </p>
+                    </div>
+                    
+                    <!-- CTA -->
+                    <a href="https://ally.com/referral?code=2J5X2J7B&CP=WebAppReferFriend" target="_blank" rel="noopener noreferrer" class="btn-primary px-10 py-5 rounded-2xl font-bold text-black text-xl inline-flex items-center space-x-3 group">
+                        <span>Escape Overdraft Fees</span>
+                        <i data-lucide="arrow-right" class="w-6 h-6 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comparison Section -->
+        <section id="comparison" class="py-20 lg:py-32" aria-labelledby="comparison-title">
+            <div class="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+                <div class="max-w-6xl mx-auto">
+                    <!-- Section Header -->
+                    <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                        <span class="text-ally-accent font-semibold tracking-wider uppercase text-sm">The Choice Is Clear</span>
+                        <h2 id="comparison-title" class="text-3xl sm:text-4xl lg:text-5xl font-bold mt-3 mb-4 font-display">
+                            Traditional Banks vs <span class="text-ally-accent">Ally</span>
+                        </h2>
+                        <p class="text-gray-400 text-lg">
+                            See why millions are making the switch to smarter banking.
+                        </p>
+                    </div>
+                    
+                    <!-- Comparison Cards -->
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <!-- Traditional Banks -->
+                        <div class="glass-card p-8 rounded-3xl border-red-500/30 reveal">
+                            <div class="flex items-center space-x-3 mb-8">
+                                <div class="w-12 h-12 rounded-xl bg-red-500/10 flex items-center justify-center">
+                                    <i data-lucide="building-2" class="w-6 h-6 text-red-500"></i>
+                                </div>
+                                <h3 class="text-2xl font-bold text-red-400">Traditional Banks</h3>
+                            </div>
+                            
+                            <ul class="space-y-4">
+                                <li class="flex items-center space-x-3 text-gray-400">
+                                    <i data-lucide="x" class="w-5 h-5 text-red-500"></i>
+                                    <span>$35 overdraft fees</span>
+                                </li>
+                                <li class="flex items-center space-x-3 text-gray-400">
+                                    <i data-lucide="x" class="w-5 h-5 text-red-500"></i>
+                                    <span>Monthly maintenance fees</span>
+                                </li>
+                                <li class="flex items-center space-x-3 text-gray-400">
+                                    <i data-lucide="x" class="w-5 h-5 text-red-500"></i>
+                                    <span>Minimum balance requirements</span>
+                                </li>
+                                <li class="flex items-center space-x-3 text-gray-400">
+                                    <i data-lucide="x" class="w-5 h-5 text-red-500"></i>
+                                    <span>Hidden penalties</span>
+                                </li>
+                                <li class="flex items-center space-x-3 text-gray-400">
+                                    <i data-lucide="x" class="w-5 h-5 text-red-500"></i>
+                                    <span>Outdated mobile apps</span>
+                                </li>
+                                <li class="flex items-center space-x-3 text-gray-400">
+                                    <i data-lucide="x" class="w-5 h-5 text-red-500"></i>
+                                    <span>Stressful banking experience</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Ally -->
+                        <div class="glass-card p-8 rounded-3xl border-ally-accent/50 reveal" style="transition-delay: 0.1s;">
+                            <div class="flex items-center space-x-3 mb-8">
+                                <div class="w-12 h-12 rounded-xl bg-ally-accent/20 flex items-center justify-center">
+                                    <i data-lucide="sparkles" class="w-6 h-6 text-ally-accent"></i>
+                                </div>
+                                <h3 class="text-2xl font-bold text-ally-accent">Ally Bank</h3>
+                            </div>
+                            
+                            <ul class="space-y-4">
+                                <li class="flex items-center space-x-3 text-gray-300">
+                                    <i data-lucide="check" class="w-5 h-5 text-ally-accent"></i>
+                                    <span><strong class="text-white">No overdraft fees ever</strong></span>
+                                </li>
+                                <li class="flex items-center space-x-3 text-gray-300">
+                                    <i data-lucide="check" class="w-5 h-5 text-ally-accent"></i>
+                                    <span>No monthly fees</span>
+                                </li>
+                                <li class="flex items-center space-x-3 text-gray-300">
+                                    <i data-lucide="check" class="w-5 h-5 text-ally-accent"></i>
+                                    <span>No minimum balance</span>
+                                </li>
+                                <li class="flex items-center space-x-3 text-gray-300">
+                                    <i data-lucide="check" class="w-5 h-5 text-ally-accent"></i>
+                                    <span>Transparent, honest banking</span>
+                                </li>
+                                <li class="flex items-center space-x-3 text-gray-300">
+                                    <i data-lucide="check" class="w-5 h-5 text-ally-accent"></i>
+                                    <span>Modern mobile experience</span>
+                                </li>
+                                <li class="flex items-center space-x-3 text-gray-300">
+                                    <i data-lucide="check" class="w-5 h-5 text-ally-accent"></i>
+                                    <span>Stress-free banking</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Bottom CTA -->
+                    <div class="mt-12 text-center reveal">
+                        <a href="https://ally.com/referral?code=2J5X2J7B&CP=WebAppReferFriend" target="_blank" rel="noopener noreferrer" class="btn-primary px-10 py-5 rounded-2xl font-bold text-black text-xl inline-flex items-center space-x-3 group">
+                            <span>Bank Like It's 2026</span>
+                            <i data-lucide="arrow-right" class="w-6 h-6 group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Section -->
+        <section class="py-20 lg:py-32 bg-gradient-to-b from-transparent via-ally-accent/5 to-transparent" aria-labelledby="trust-title">
+            <div class="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+                <div class="max-w-6xl mx-auto">
+                    <!-- Section Header -->
+                    <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                        <span class="text-ally-accent font-semibold tracking-wider uppercase text-sm">Why Trust Ally</span>
+                        <h2 id="trust-title" class="text-3xl sm:text-4xl lg:text-5xl font-bold mt-3 mb-4 font-display">
+                            Bank Smarter, <span class="text-ally-accent">Stress Less</span>
+                        </h2>
+                    </div>
+                    
+                    <!-- Trust Cards -->
+                    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <div class="glass-card p-6 rounded-3xl text-center hover-lift reveal">
+                            <div class="w-16 h-16 rounded-2xl bg-ally-accent/10 flex items-center justify-center mx-auto mb-4">
+                                <i data-lucide="shield-check" class="w-8 h-8 text-ally-accent"></i>
+                            </div>
+                            <h3 class="font-bold text-lg mb-2">FDIC Insured</h3>
+                            <p class="text-gray-400 text-sm">Your money is protected up to $250,000</p>
+                        </div>
+                        
+                        <div class="glass-card p-6 rounded-3xl text-center hover-lift reveal" style="transition-delay: 0.1s;">
+                            <div class="w-16 h-16 rounded-2xl bg-ally-accent/10 flex items-center justify-center mx-auto mb-4">
+                                <i data-lucide="globe" class="w-8 h-8 text-ally-accent"></i>
+                            </div>
+                            <h3 class="font-bold text-lg mb-2">Fully Online</h3>
+                            <p class="text-gray-400 text-sm">Bank anywhere, anytime, any device</p>
+                        </div>
+                        
+                        <div class="glass-card p-6 rounded-3xl text-center hover-lift reveal" style="transition-delay: 0.2s;">
+                            <div class="w-16 h-16 rounded-2xl bg-ally-accent/10 flex items-center justify-center mx-auto mb-4">
+                                <i data-lucide="headphones" class="w-8 h-8 text-ally-accent"></i>
+                            </div>
+                            <h3 class="font-bold text-lg mb-2">24/7 Support</h3>
+                            <p class="text-gray-400 text-sm">Real humans, always available</p>
+                        </div>
+                        
+                        <div class="glass-card p-6 rounded-3xl text-center hover-lift reveal" style="transition-delay: 0.3s;">
+                            <div class="w-16 h-16 rounded-2xl bg-ally-accent/10 flex items-center justify-center mx-auto mb-4">
+                                <i data-lucide="users" class="w-8 h-8 text-ally-accent"></i>
+                            </div>
+                            <h3 class="font-bold text-lg mb-2">10M+ Customers</h3>
+                            <p class="text-gray-400 text-sm">Millions trust Ally every day</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Big Stats -->
+                    <div class="mt-16 glass-card p-8 lg:p-12 rounded-3xl reveal">
+                        <div class="grid sm:grid-cols-3 gap-8 text-center">
+                            <div>
+                                <p class="text-4xl lg:text-5xl font-bold text-ally-accent mb-2">$0</p>
+                                <p class="text-gray-400">Overdraft Fees Charged</p>
+                                <p class="text-sm text-gray-600 mt-1">Ever. Period.</p>
+                            </div>
+                            <div>
+                                <p class="text-4xl lg:text-5xl font-bold text-ally-accent mb-2">4.9★</p>
+                                <p class="text-gray-400">App Store Rating</p>
+                                <p class="text-sm text-gray-600 mt-1">From 500K+ reviews</p>
+                            </div>
+                            <div>
+                                <p class="text-4xl lg:text-5xl font-bold text-ally-accent mb-2">24/7</p>
+                                <p class="text-gray-400">Customer Support</p>
+                                <p class="text-sm text-gray-600 mt-1">Real humans, always</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="py-20 lg:py-32" aria-labelledby="testimonials-title">
+            <div class="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+                <div class="max-w-6xl mx-auto">
+                    <!-- Section Header -->
+                    <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                        <span class="text-ally-accent font-semibold tracking-wider uppercase text-sm">Real Stories</span>
+                        <h2 id="testimonials-title" class="text-3xl sm:text-4xl lg:text-5xl font-bold mt-3 mb-4 font-display">
+                            Millions Are <span class="text-ally-accent">Ditching</span> Big Banks
+                        </h2>
+                    </div>
+                    
+                    <!-- Testimonials Grid -->
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div class="glass-card p-6 rounded-3xl reveal">
+                            <div class="flex items-center space-x-1 mb-4">
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                            </div>
+                            <p class="text-gray-300 mb-6 leading-relaxed">
+                                "I used to get hit with $35 overdraft fees every month. Since switching to Ally, I've saved hundreds. The peace of mind is priceless."
+                            </p>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center text-sm font-bold">
+                                    JM
+                                </div>
+                                <div>
+                                    <p class="font-semibold">Jessica M.</p>
+                                    <p class="text-sm text-gray-500">Freelance Designer</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="glass-card p-6 rounded-3xl reveal" style="transition-delay: 0.1s;">
+                            <div class="flex items-center space-x-1 mb-4">
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                            </div>
+                            <p class="text-gray-300 mb-6 leading-relaxed">
+                                "The app is incredible. Real-time notifications, instant transfers, and I never worry about overdraft fees. Banking finally makes sense."
+                            </p>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center text-sm font-bold">
+                                    DK
+                                </div>
+                                <div>
+                                    <p class="font-semibold">David K.</p>
+                                    <p class="text-sm text-gray-500">Software Engineer</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="glass-card p-6 rounded-3xl reveal" style="transition-delay: 0.2s;">
+                            <div class="flex items-center space-x-1 mb-4">
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-lucide="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                            </div>
+                            <p class="text-gray-300 mb-6 leading-relaxed">
+                                "As a gig worker, my income varies. Ally doesn't punish me for that. No minimum balance, no fees. Just honest banking."
+                            </p>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-green-500 to-emerald-500 flex items-center justify-center text-sm font-bold">
+                                    AL
+                                </div>
+                                <div>
+                                    <p class="font-semibold">Amanda L.</p>
+                                    <p class="text-sm text-gray-500">Content Creator</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Referral Section -->
+        <section class="py-20 lg:py-32 relative overflow-hidden" aria-labelledby="referral-title">
+            <div class="absolute inset-0 bg-gradient-to-t from-ally-accent/10 via-transparent to-transparent"></div>
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-ally-accent/20 rounded-full blur-3xl"></div>
+            
+            <div class="relative w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+                <div class="max-w-4xl mx-auto text-center reveal">
+                    <span class="text-ally-accent font-semibold tracking-wider uppercase text-sm">Join The Movement</span>
+                    <h2 id="referral-title" class="text-3xl sm:text-4xl lg:text-6xl font-bold mt-3 mb-6 font-display">
+                        Open An Account Using <span class="text-ally-accent">My Invite</span>
+                    </h2>
+                    <p class="text-gray-400 text-lg sm:text-xl mb-8 max-w-2xl mx-auto">
+                        Join the smarter side of banking. No overdraft fees. No monthly fees. No stress. Just honest banking that works for you.
+                    </p>
+                    
+                    <!-- Referral Link Display -->
+                    <div class="glass-card inline-flex flex-col sm:flex-row items-center gap-4 p-6 rounded-2xl border-ally-accent/30 mb-8">
+                        <div class="text-left">
+                            <p class="text-xs text-gray-500 uppercase tracking-wider mb-1">Your Referral Link</p>
+                            <p class="text-sm font-mono text-ally-accent break-all">ally.com/referral?code=2J5X2J7B</p>
+                        </div>
+                        <button onclick="copyReferralLink()" class="btn-primary px-6 py-3 rounded-xl font-semibold text-black flex items-center space-x-2 whitespace-nowrap">
+                            <i data-lucide="copy" class="w-5 h-5"></i>
+                            <span>Copy Link</span>
+                        </button>
+                    </div>
+                    
+                    <!-- Primary CTA -->
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <a href="https://ally.com/referral?code=2J5X2J7B&CP=WebAppReferFriend" target="_blank" rel="noopener noreferrer" class="btn-primary px-10 py-5 rounded-2xl font-bold text-black text-xl flex items-center justify-center space-x-3 group">
+                            <span>Join Ally Now</span>
+                            <i data-lucide="external-link" class="w-6 h-6 group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Trust Badges -->
+                    <div class="mt-8 flex flex-wrap justify-center gap-6 text-sm text-gray-500">
+                        <div class="flex items-center space-x-2">
+                            <i data-lucide="shield-check" class="w-4 h-4 text-ally-accent"></i>
+                            <span>FDIC Insured</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i data-lucide="zap" class="w-4 h-4 text-ally-accent"></i>
+                            <span>5-Min Setup</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i data-lucide="badge-check" class="w-4 h-4 text-ally-accent"></i>
+                            <span>No Credit Check</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="py-20 lg:py-32" aria-labelledby="faq-title">
+            <div class="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+                <div class="max-w-4xl mx-auto">
+                    <!-- Section Header -->
+                    <div class="text-center mb-16 reveal">
+                        <span class="text-ally-accent font-semibold tracking-wider uppercase text-sm">FAQ</span>
+                        <h2 id="faq-title" class="text-3xl sm:text-4xl lg:text-5xl font-bold mt-3 mb-4 font-display">
+                            Questions? <span class="text-ally-accent">Answers.</span>
+                        </h2>
+                    </div>
+                    
+                    <!-- FAQ Items -->
+                    <div class="space-y-4 reveal">
+                        <div class="faq-item glass-card rounded-2xl overflow-hidden">
+                            <button class="faq-question w-full flex items-center justify-between p-6 text-left" onclick="toggleFaq(this)">
+                                <span class="font-semibold text-lg">How does Ally handle overdrafts?</span>
+                                <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-ally-accent"></i>
+                            </button>
+                            <div class="faq-answer px-6">
+                                <p class="text-gray-400 pb-6">
+                                    Simple: we don't charge overdraft fees. If you don't have enough money, we either decline the transaction or pull from your savings (if you have overdraft protection enabled). Either way, you pay $0 in fees. We believe you shouldn't be punished for honest mistakes.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item glass-card rounded-2xl overflow-hidden">
+                            <button class="faq-question w-full flex items-center justify-between p-6 text-left" onclick="toggleFaq(this)">
+                                <span class="font-semibold text-lg">Are there really no monthly fees?</span>
+                                <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-ally-accent"></i>
+                            </button>
+                            <div class="faq-answer px-6">
+                                <p class="text-gray-400 pb-6">
+                                    Really. No monthly maintenance fees. No minimum balance fees. No paper statement fees. No hidden fees of any kind. We're an online bank, which means we don't have the overhead of brick-and-mortar branches. We pass those savings to you.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item glass-card rounded-2xl overflow-hidden">
+                            <button class="faq-question w-full flex items-center justify-between p-6 text-left" onclick="toggleFaq(this)">
+                                <span class="font-semibold text-lg">Is Ally Bank legit? Is my money safe?</span>
+                                <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-ally-accent"></i>
+                            </button>
+                            <div class="faq-answer px-6">
+                                <p class="text-gray-400 pb-6">
+                                    Absolutely. Ally Bank is FDIC insured up to $250,000 per depositor. We've been in business since 1919 and have over 10 million customers. We're a real bank, just without the physical branches and predatory fees.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item glass-card rounded-2xl overflow-hidden">
+                            <button class="faq-question w-full flex items-center justify-between p-6 text-left" onclick="toggleFaq(this)">
+                                <span class="font-semibold text-lg">How do I deposit cash without branches?</span>
+                                <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-ally-accent"></i>
+                            </button>
+                            <div class="faq-answer px-6">
+                                <p class="text-gray-400 pb-6">
+                                    You can deposit cash at over 43,000 Allpoint ATMs nationwide (fee-free). You can also use mobile check deposit, direct deposit, or transfer from another bank. Most people rarely need cash deposits these days, but we've got you covered when you do.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item glass-card rounded-2xl overflow-hidden">
+                            <button class="faq-question w-full flex items-center justify-between p-6 text-left" onclick="toggleFaq(this)">
+                                <span class="font-semibold text-lg">What happens when I use the referral link?</span>
+                                <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-ally-accent"></i>
+                            </button>
+                            <div class="faq-answer px-6">
+                                <p class="text-gray-400 pb-6">
+                                    You'll be taken to Ally's official website to open an account. The referral code is automatically applied. Once you open and fund your account, both you and the referrer may be eligible for a bonus (terms apply). It's a win-win!
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/5 py-12" role="contentinfo">
+        <div class="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-4 gap-8 mb-12">
+                    <!-- Brand -->
+                    <div class="md:col-span-2">
+                        <div class="flex items-center space-x-2 mb-4">
+                            <div class="w-10 h-10 rounded-xl bg-ally-accent flex items-center justify-center">
+                                <span class="text-2xl">🏦</span>
+                            </div>
+                            <span class="font-bold text-xl font-display">ALLY</span>
+                        </div>
+                        <p class="text-gray-500 mb-4 max-w-sm">
+                            The bank that doesn't punish you for being human. No overdraft fees. No monthly fees. No BS.
+                        </p>
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center hover:bg-ally-accent/20 transition-colors" aria-label="Twitter">
+                                <i data-lucide="twitter" class="w-5 h-5"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center hover:bg-ally-accent/20 transition-colors" aria-label="Instagram">
+                                <i data-lucide="instagram" class="w-5 h-5"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center hover:bg-ally-accent/20 transition-colors" aria-label="TikTok">
+                                <i data-lucide="music" class="w-5 h-5"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Quick Links -->
+                    <div>
+                        <h3 class="font-semibold mb-4">Quick Links</h3>
+                        <ul class="space-y-2 text-gray-500">
+                            <li><a href="#why-ally" class="hover:text-ally-accent transition-colors">Why Ally</a></li>
+                            <li><a href="#comparison" class="hover:text-ally-accent transition-colors">Comparison</a></li>
+                            <li><a href="#viral" class="hover:text-ally-accent transition-colors">The Truth</a></li>
+                            <li><a href="#faq" class="hover:text-ally-accent transition-colors">FAQ</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Legal -->
+                    <div>
+                        <h3 class="font-semibold mb-4">Legal</h3>
+                        <ul class="space-y-2 text-gray-500">
+                            <li><a href="#" class="hover:text-ally-accent transition-colors">Privacy Policy</a></li>
+                            <li><a href="#" class="hover:text-ally-accent transition-colors">Terms of Service</a></li>
+                            <li><a href="#" class="hover:text-ally-accent transition-colors">Disclaimer</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Disclaimer -->
+                <div class="border-t border-white/5 pt-8">
+                    <p class="text-gray-600 text-sm mb-4">
+                        <strong>Disclaimer:</strong> This is an independent referral page. Ally Bank is a trademark of Ally Financial Inc. This site is not affiliated with or endorsed by Ally Financial Inc. Referral bonuses are subject to Ally's terms and conditions. FDIC insured up to $250,000.
+                    </p>
+                    <div class="flex flex-col sm:flex-row justify-between items-center gap-4">
+                        <p class="text-gray-600 text-sm">
+                            © 2024 Ally Bank Referral. All rights reserved.
+                        </p>
+                        <a href="https://ally.com/referral?code=2J5X2J7B&CP=WebAppReferFriend" target="_blank" rel="noopener noreferrer" class="text-ally-accent font-mono text-sm hover:underline">
+                            ally.com/referral?code=2J5X2J7B
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky CTA Bar -->
+    <div id="sticky-cta" class="sticky-cta fixed bottom-0 left-0 right-0 glass z-30 border-t border-white/10">
+        <div class="w-full px-4 sm:px-6 lg:px-8 xl:px-12 py-4">
+            <div class="flex items-center justify-between max-w-6xl mx-auto">
+                <div class="hidden sm:block">
+                    <p class="font-semibold">Stop Paying Overdraft Fees</p>
+                    <p class="text-sm text-gray-500">Join 10M+ smart bankers</p>
+                </div>
+                <div class="flex items-center space-x-3 w-full sm:w-auto">
+                    <button onclick="copyReferralLink()" class="btn-secondary px-4 py-2.5 rounded-lg font-medium flex items-center space-x-2 flex-1 sm:flex-initial justify-center">
+                        <i data-lucide="copy" class="w-4 h-4"></i>
+                        <span>Copy Link</span>
+                    </button>
+                    <a href="https://ally.com/referral?code=2J5X2J7B&CP=WebAppReferFriend" target="_blank" rel="noopener noreferrer" class="btn-primary px-6 py-2.5 rounded-lg font-bold text-black flex items-center space-x-2">
+                        <span>Join Ally</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Exit Intent Popup -->
+    <div id="exit-popup" class="exit-popup fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+        <div class="glass-card max-w-md w-full p-8 rounded-3xl relative">
+            <button onclick="closeExitPopup()" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/5 flex items-center justify-center hover:bg-white/10 transition-colors" aria-label="Close popup">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            
+            <div class="text-center">
+                <div class="w-16 h-16 rounded-full bg-ally-accent/10 flex items-center justify-center mx-auto mb-4">
+                    <i data-lucide="alert-circle" class="w-8 h-8 text-ally-accent"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-2">Wait! Don't Go Back to Fee Hell</h3>
+                <p class="text-gray-400 mb-6">
+                    Big banks charge $35 every time you overdraft. Ally charges $0. Ever. Join 10M+ people who escaped.
+                </p>
+                <div class="flex gap-3">
+                    <a href="https://ally.com/referral?code=2J5X2J7B&CP=WebAppReferFriend" target="_blank" rel="noopener noreferrer" class="btn-primary flex-1 py-3 rounded-xl font-bold text-black" onclick="closeExitPopup()">
+                        Join Ally Now
+                    </a>
+                    <button onclick="closeExitPopup()" class="btn-secondary flex-1 py-3 rounded-xl font-semibold">
+                        Maybe Later
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-24 left-1/2 -translate-x-1/2 glass-card px-6 py-3 rounded-xl flex items-center space-x-3 opacity-0 translate-y-4 transition-all duration-300 pointer-events-none z-50">
+        <i data-lucide="check-circle" class="w-5 h-5 text-ally-accent"></i>
+        <span id="toast-message">Link copied to clipboard!</span>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        // Initialize Lucide icons
+        document.addEventListener('DOMContentLoaded', function() {
+            lucide.createIcons();
+            initScrollAnimations();
+            initStickyCTA();
+            initExitIntent();
+        });
+
+        // Copy referral link function
+        function copyReferralLink() {
+            const link = 'https://ally.com/referral?code=2J5X2J7B&CP=WebAppReferFriend';
+            navigator.clipboard.writeText(link).then(() => {
+                showToast('Referral link copied to clipboard!');
+            }).catch(() => {
+                const textarea = document.createElement('textarea');
+                textarea.value = link;
+                document.body.appendChild(textarea);
+                textarea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textarea);
+                showToast('Referral link copied to clipboard!');
+            });
+        }
+
+        // Show toast notification
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const toastMessage = document.getElementById('toast-message');
+            toastMessage.textContent = message;
+            toast.classList.remove('opacity-0', 'translate-y-4');
+            toast.classList.add('opacity-100', 'translate-y-0');
+            
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-4');
+                toast.classList.remove('opacity-100', 'translate-y-0');
+            }, 3000);
+        }
+
+        // FAQ Toggle
+        function toggleFaq(button) {
+            const faqItem = button.closest('.faq-item');
+            const isActive = faqItem.classList.contains('active');
+            
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('active');
+            });
+            
+            if (!isActive) {
+                faqItem.classList.add('active');
+            }
+        }
+
+        // Scroll Animations
+        function initScrollAnimations() {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, observerOptions);
+            
+            document.querySelectorAll('.reveal').forEach(el => {
+                observer.observe(el);
+            });
+        }
+
+        // Sticky CTA
+        function initStickyCTA() {
+            const stickyCta = document.getElementById('sticky-cta');
+            let lastScroll = 0;
+            
+            window.addEventListener('scroll', () => {
+                const currentScroll = window.pageYOffset;
+                
+                if (currentScroll > 500 && currentScroll > lastScroll) {
+                    stickyCta.classList.add('visible');
+                } else if (currentScroll < 500) {
+                    stickyCta.classList.remove('visible');
+                }
+                
+                lastScroll = currentScroll;
+            });
+        }
+
+        // Exit Intent Popup
+        function initExitIntent() {
+            let shown = false;
+            
+            document.addEventListener('mouseleave', (e) => {
+                if (e.clientY < 10 && !shown) {
+                    showExitPopup();
+                    shown = true;
+                }
+            });
+        }
+
+        function showExitPopup() {
+            document.getElementById('exit-popup').classList.add('active');
+        }
+
+        function closeExitPopup() {
+            document.getElementById('exit-popup').classList.remove('active');
+        }
+
+        // Close popup on backdrop click
+        document.getElementById('exit-popup').addEventListener('click', (e) => {
+            if (e.target === e.currentTarget) {
+                closeExitPopup();
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<svg width="1200" height="600" viewBox="0 0 1200 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradientTwitter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0A0A0A"/>
+      <stop offset="50%" style="stop-color:#16213e"/>
+      <stop offset="100%" style="stop-color:#0A0A0A"/>
+    </linearGradient>
+    <filter id="glowTwitter" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="20" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <rect width="1200" height="600" fill="url(#bgGradientTwitter)"/>
+  
+  <circle cx="0" cy="0" r="250" fill="#00D632" opacity="0.04"/>
+  <circle cx="1200" cy="600" r="300" fill="#00D632" opacity="0.04"/>
+  
+  <text x="200" y="180" font-family="Arial, sans-serif" font-size="100" fill="#00D632" opacity="0.1" font-weight="bold">$</text>
+  <text x="900" y="420" font-family="Arial, sans-serif" font-size="130" fill="#00D632" opacity="0.1" font-weight="bold">$</text>
+  
+  <g transform="translate(600, 80)">
+    <rect x="-35" y="-35" width="70" height="70" rx="18" fill="#00D632" filter="url(#glowTwitter)"/>
+    <text x="0" y="12" font-family="Arial, sans-serif" font-size="40" fill="#0A0A0A" text-anchor="middle" font-weight="bold">🏦</text>
+  </g>
+  
+  <text x="600" y="180" font-family="Space Grotesk, Inter, Arial, sans-serif" font-size="64" fill="#ffffff" text-anchor="middle" font-weight="800">
+    Paid $35 for tacos?
+  </text>
+  <text x="600" y="250" font-family="Space Grotesk, Inter, Arial, sans-serif" font-size="64" fill="#00D632" text-anchor="middle" font-weight="800">
+    Yeah. Ally Doesn't.
+  </text>
+  
+  <text x="600" y="320" font-family="Inter, Arial, sans-serif" font-size="26" fill="#9CA3AF" text-anchor="middle" font-weight="400">
+    NO OVERDRAFT FEES. EVER.
+  </text>
+  
+  <g transform="translate(600, 420)">
+    <text x="0" y="0" font-family="Inter, Arial, sans-serif" font-size="80" fill="#ffffff" text-anchor="middle">🌮</text>
+  </g>
+  
+  <g transform="translate(600, 520)">
+    <text x="0" y="0" font-family="Inter, Arial, sans-serif" font-size="18" fill="#6B7280" text-anchor="middle">
+      Join Ally • Zero Overdraft Fees • 10M+ Customers
+    </text>
+  </g>
+  
+  <rect x="40" y="40" width="50" height="3" fill="#00D632" opacity="0.6"/>
+  <rect x="40" y="40" width="3" height="50" fill="#00D632" opacity="0.6"/>
+  
+  <rect x="1110" y="557" width="50" height="3" fill="#00D632" opacity="0.6"/>
+  <rect x="1157" y="510" width="3" height="50" fill="#00D632" opacity="0.6"/>
+</svg>
